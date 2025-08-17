@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/DM-Proj/mlruns/890894440654939339/6c0591f428e949fa8ed75c85ae903a6e/artifacts
+end_time: 1736123536563
+entry_point_name: ''
+experiment_id: '890894440654939339'
+lifecycle_stage: active
+run_id: 6c0591f428e949fa8ed75c85ae903a6e
+run_name: 'Early Stopping Enabled - Test Size: 0.3'
+run_uuid: 6c0591f428e949fa8ed75c85ae903a6e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1736123531922
+status: 3
+tags: []
+user_id: Asus

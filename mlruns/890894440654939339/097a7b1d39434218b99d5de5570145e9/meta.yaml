@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/DM-Proj/mlruns/890894440654939339/097a7b1d39434218b99d5de5570145e9/artifacts
+end_time: 1736123549614
+entry_point_name: ''
+experiment_id: '890894440654939339'
+lifecycle_stage: active
+run_id: 097a7b1d39434218b99d5de5570145e9
+run_name: 'Complexity: Small - Test Size: 0.4'
+run_uuid: 097a7b1d39434218b99d5de5570145e9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1736123542399
+status: 3
+tags: []
+user_id: Asus

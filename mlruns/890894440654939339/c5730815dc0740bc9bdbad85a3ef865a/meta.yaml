@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/DM-Proj/mlruns/890894440654939339/c5730815dc0740bc9bdbad85a3ef865a/artifacts
+end_time: 1736123605423
+entry_point_name: ''
+experiment_id: '890894440654939339'
+lifecycle_stage: active
+run_id: c5730815dc0740bc9bdbad85a3ef865a
+run_name: 'Pruning: Shallow Network - Test Size: 0.4'
+run_uuid: c5730815dc0740bc9bdbad85a3ef865a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1736123592169
+status: 3
+tags: []
+user_id: Asus

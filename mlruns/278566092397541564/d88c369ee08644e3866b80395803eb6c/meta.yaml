@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Asus/Desktop/mlruns/278566092397541564/d88c369ee08644e3866b80395803eb6c/artifacts
+end_time: 1736107667227
+entry_point_name: ''
+experiment_id: '278566092397541564'
+lifecycle_stage: active
+run_id: d88c369ee08644e3866b80395803eb6c
+run_name: Early Stopping Enabled
+run_uuid: d88c369ee08644e3866b80395803eb6c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1736107663484
+status: 3
+tags: []
+user_id: Asus
